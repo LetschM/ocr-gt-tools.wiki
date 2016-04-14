@@ -1,3 +1,3 @@
 # Treatment of special characters in scanned texts for "Ground Truth" version
-In most of the french, latin or spanish texts there will most likely occur some special characters like [ligatures](https://github.com/LetschM/ocr-gt-tools/wiki/Diacritics), [abbreviations](https://github.com/LetschM/ocr-gt-tools/wiki/Abreviation) or [diacritics](https://github.com/LetschM/ocr-gt-tools/wiki/Diacritics).
+In most of the old french, latin or spanish writings there will most likely occur some special characters like [ligatures](https://github.com/LetschM/ocr-gt-tools/wiki/Diacritics), [abbreviations](https://github.com/LetschM/ocr-gt-tools/wiki/Abreviation) or [diacritics](https://github.com/LetschM/ocr-gt-tools/wiki/Diacritics). A detailed guideline for character recognition and special character treatment is given in the [german text archive (Deutsches Textarchiv)](http://www.deutschestextarchiv.de/doku/richtlinien).
 
